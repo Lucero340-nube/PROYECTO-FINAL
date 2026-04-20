@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calvillo, Aguascalientes — Pueblo Mágico</title>
+  <link rel="stylesheet" href="css/styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header id="inicio">
+    <div class="header-overlay">
+      <div class="header-content">
+        <p class="subtitle-top">Pueblo Mágico · Aguascalientes</p>
+        <h1>Calvillo</h1>
+        <p class="tagline">La Capital Mundial de la Guayaba</p>
+        <a href="#informacion" class="btn-explorar">Explorar →</a>
+      </div>
+    </div>
+    <div class="header-scroll-hint">↓</div>
+  </header>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <span class="nav-logo">✦ Calvillo</span>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#informacion">Información</a></li>
+        <li><a href="#lugares">Lugares</a></li>
+        <li><a href="#gastronomia">Gastronomía</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button class="nav-toggle" onclick="toggleMenu()">☰</button>
+    </div>
+    <ul class="nav-mobile" id="navMobile">
+      <li><a href="#inicio" onclick="toggleMenu()">Inicio</a></li>
+      <li><a href="#informacion" onclick="toggleMenu()">Información</a></li>
+      <li><a href="#lugares" onclick="toggleMenu()">Lugares</a></li>
+      <li><a href="#gastronomia" onclick="toggleMenu()">Gastronomía</a></li>
+      <li><a href="#galeria" onclick="toggleMenu()">Galería</a></li>
+      <li><a href="#contacto" onclick="toggleMenu()">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- SECCIÓN 1: INFORMACIÓN -->
+    <section id="informacion" class="seccion seccion-info">
+      <div class="seccion-header">
+        <span class="seccion-num">01</span>
+        <h2>Información del Lugar</h2>
+        <div class="linea"></div>
+      </div>
+      <div class="info-grid">
+        <article class="info-card">
+          <div class="info-img-wrap">
+            <img src="img/calvillo-panoramica.jpg" alt="Vista panorámica de Calvillo" onerror="this.src='https://th.bing.com/th/id/R.dc0b3e7894425bf43ee2347fdc6fc398?rik=MRHiGyvkqApz%2bA&pid=ImgRaw&r=0'; this.onerror=null;" />
+          </div>
+          <div class="info-texto">
+            <h3>¿Qué es Calvillo?</h3>
+            <p>Calvillo es un municipio ubicado en el estado de Aguascalientes, México. Fue nombrado <strong>Pueblo Mágico</strong> en el año 2011, reconocimiento otorgado por la Secretaría de Turismo gracias a su riqueza cultural, histórica y natural.</p>
+            <p>Se encuentra en la Sierra del Laurel, a una altitud promedio de 1,750 metros sobre el nivel del mar, lo que le otorga un clima templado y agradable durante todo el año.</p>
+            <ul class="info-datos">
+              <li>📍 Ubicación: Aguascalientes, México</li>
+              <li>👥 Población: ~60,000 habitantes</li>
+              <li>🌡️ Clima: Templado semiseco</li>
+              <li>🏅 Pueblo Mágico desde: 2011</li>
+            </ul>
+          </div>
+        </article>
+        <article class="info-card">
+          <div class="info-img-wrap">
+            <img src="img/calvillo-historia.jpg" alt="Historia de Calvillo" onerror="this.src='https://th.bing.com/th/id/R.aaf058e0c7d1c3226d6672f437fe38ba?rik=i4yWZLCQnBx2%2bA&riu=http%3a%2f%2fthetraveler.com.mx%2fimages%2fpueblos_magicos%2faguascalientes%2fcalvillo.jpg&ehk=isUg4t%2bRXXF5mktcfN4oVNJGUpfQluiHzggycmMQsTE%3d&risl=&pid=ImgRaw&r=0'; this.onerror=null;" />
+          </div>
+          <div class="info-texto">
+            <h3>Historia y Origen</h3>
+            <p>La historia de Calvillo se remonta al siglo XVI, cuando fue fundado como congregación de indígenas por los franciscanos. Su nombre oficial es <strong>Villa de la Purísima Concepción de Calvillo</strong>, nombre que honra a su patrona.</p>
+            <p>A lo largo de los siglos, Calvillo se desarrolló como un importante centro agrícola y ganadero de la región. Hoy en día, es mundialmente reconocido como la <em>"Capital Mundial de la Guayaba"</em>, siendo el principal productor de esta fruta en México.</p>
+            <ul class="info-datos">
+              <li>📅 Fundación: Siglo XVI</li>
+              <li>🍃 Producto estrella: Guayaba</li>
+              <li>⛪ Patrona: Virgen de la Purísima</li>
+              <li>🌿 Región: Sierra del Laurel</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: LUGARES TURÍSTICOS -->
+    <section id="lugares" class="seccion seccion-lugares">
+      <div class="seccion-header">
+        <span class="seccion-num">02</span>
+        <h2>Lugares Turísticos</h2>
+        <div class="linea"></div>
+      </div>
+      <p class="seccion-desc">Calvillo ofrece una gran variedad de sitios que mezclan historia, naturaleza y tradición. Estos son los imperdibles.</p>
+      <div class="lugares-grid">
+
+        <article class="lugar-card">
+          <div class="lugar-img">
+            <img src="img/parroquia.jpg" alt="Parroquia de Calvillo" onerror="this.src='https://tse4.mm.bing.net/th/id/OIP.eRkWbZ39Q9XQ82E49k0A_QHaE9?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <span class="lugar-tag">Histórico</span>
+          </div>
+          <div class="lugar-info">
+            <h3>Parroquia de la Purísima Concepción</h3>
+            <p>El templo más emblemático de Calvillo, construido en el siglo XVIII con arquitectura barroca colonial. Es el corazón espiritual del pueblo y un símbolo identitario para sus habitantes.</p>
+          </div>
+        </article>
+
+        <article class="lugar-card">
+          <div class="lugar-img">
+            <img src="img/presa.jpg" alt="Presa Calles" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=500&q=80'; this.onerror=null;" />
+            <span class="lugar-tag">Natural</span>
+          </div>
+          <div class="lugar-info">
+            <h3>Presa Plutarco Elías Calles</h3>
+            <p>Una de las atracciones naturales más importantes del municipio. Ideal para practicar pesca deportiva, paseos en lancha y disfrutar del paisaje serrano que rodea sus aguas.</p>
+          </div>
+        </article>
+
+        <article class="lugar-card">
+          <div class="lugar-img">
+            <img src="img/jardin.jpg" alt="Jardín Principal de Calvillo" onerror="this.src='https://th.bing.com/th/id/R.8a6a766a9f126cbc11186c5f51cf75a7?rik=sy72Jkj7O7czEg&pid=ImgRaw&r=0'; this.onerror=null;" />
+            <span class="lugar-tag">Cultural</span>
+          </div>
+          <div class="lugar-info">
+            <h3>Jardín Principal</h3>
+            <p>El centro de la vida social y cultural de Calvillo. Rodeado de portales, cafeterías y comercios tradicionales, es el punto de reunión donde converge la magia del pueblo mágico.</p>
+          </div>
+        </article>
+
+        <article class="lugar-card">
+          <div class="lugar-img">
+            <img src="img/huertos.jpg" alt="Huertos de guayaba en Calvillo" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.BK7vs7ARrjlXxZ_scIOt1gHaEn?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <span class="lugar-tag">Ecoturismo</span>
+          </div>
+          <div class="lugar-info">
+            <h3>Huertos de Guayaba</h3>
+            <p>Una experiencia única en el mundo: recorrer los extensos huertos de guayaba que dan fama internacional a Calvillo. En temporada de cosecha (octubre-enero), los visitantes pueden participar en la recolección.</p>
+          </div>
+        </article>
+
+        <article class="lugar-card">
+          <div class="lugar-img">
+            <img src="img/museo.jpg" alt="Museo de la Guayaba" onerror="this.src='https://th.bing.com/th/id/R.d614e60ffedfc62ca6a5155b577571ae?rik=iEbKIr6sbq1iBw&riu=http%3a%2f%2fwww.calvillopueblomagico.com%2fwp-content%2fuploads%2f2019%2f11%2finfoags_AgsMx_Calvillo_MUNPUMA-1024x683.jpg&ehk=rDS7CI6GNNXA3%2fgmKoCMpwPEfQ%2bUVhNYXALUzjLBLCA%3d&risl=&pid=ImgRaw&r=0'; this.onerror=null;" />
+            <span class="lugar-tag">Museo</span>
+          </div>
+          <div class="lugar-info">
+            <h3>Casa de la Cultura y Museo Local</h3>
+            <p>Espacio dedicado a la preservación del patrimonio histórico y artístico de Calvillo. Alberga exposiciones permanentes sobre la historia del municipio, sus tradiciones y la importancia de la guayaba en la región.</p>
+          </div>
+        </article>
+
+        <article class="lugar-card">
+          <div class="lugar-img">
+            <img src="img/cerro.jpg" alt="Cerro del Muerto en Aguascalientes" onerror="this.src='https://images.unsplash.com/photo-1483728642387-6c3bdd6c93e5?w=500&q=80'; this.onerror=null;" />
+            <span class="lugar-tag">Aventura</span>
+          </div>
+          <div class="lugar-info">
+            <h3>Sierra del Laurel</h3>
+            <p>La sierra que enmarca Calvillo ofrece rutas de senderismo, miradores naturales y una biodiversidad impresionante. Perfecta para quienes buscan contacto directo con la naturaleza y el aire puro de las montañas.</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: GASTRONOMÍA Y CULTURA -->
+    <section id="gastronomia" class="seccion seccion-gastro">
+      <div class="seccion-header claro">
+        <span class="seccion-num">03</span>
+        <h2>Gastronomía y Cultura</h2>
+        <div class="linea"></div>
+      </div>
+      <div class="gastro-contenedor">
+        <div class="gastro-intro">
+          <p>La cocina de Calvillo es una expresión viva de su identidad. Cada platillo cuenta la historia de una tierra fértil y un pueblo orgulloso de sus raíces.</p>
+        </div>
+        <div class="gastro-grid">
+
+          <article class="gastro-card">
+            <img src="img/guayaba-fruta.jpg" alt="Guayaba de Calvillo" onerror="this.src='https://tse2.mm.bing.net/th/id/OIP.O85Q2JzOhb5kLq-pRUoC2QHaEK?w=1140&h=641&rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <div class="gastro-text">
+              <h3>🍈 La Guayaba</h3>
+              <p>El producto estrella de Calvillo. Se consume fresca, en mermeladas, jugos, dulces cristalizados, ate y hasta en licores artesanales. La variedad local es reconocida por su tamaño, color rosado y sabor dulce intenso.</p>
+            </div>
+          </article>
+
+          <article class="gastro-card">
+            <img src="img/birria.jpg" alt="Birria de chivo" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.QHZTN-Pj-SWJYuXhBUSfLAHaFC?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <div class="gastro-text">
+              <h3>🍖 Birria de Chivo</h3>
+              <p>Plato tradicional de la región, preparado con carne de chivo marinada en una mezcla de chiles y especias, cocida lentamente en horno de piedra. Se sirve en caldo o en tacos con cebolla, cilantro y limón.</p>
+            </div>
+          </article>
+
+          <article class="gastro-card">
+            <img src="img/dulces.jpg" alt="Dulces típicos de Calvillo" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.Vu_pfARvBbTNrNHwfeaxsgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <div class="gastro-text">
+              <h3>🍬 Dulces Artesanales</h3>
+              <p>Los mercados de Calvillo son famosos por sus dulces tradicionales: cajeta, ate de guayaba, chilacayote en almíbar, jamoncillo y mazapán de guayaba. Son el souvenir perfecto para llevar a casa.</p>
+            </div>
+          </article>
+
+          <article class="gastro-card">
+            <img src="img/feria.jpg" alt="Feria Nacional de la Guayaba" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.QP_9p23k84TpCnIeD-0IggHaE2?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <div class="gastro-text">
+              <h3>🎡 Feria Nacional de la Guayaba</h3>
+              <p>Celebrada cada año entre noviembre y diciembre, esta feria es el evento cultural más importante de Calvillo. Incluye concursos gastronómicos, jaripeos, exposiciones artesanales, bailes folclóricos y coronación de reina.</p>
+            </div>
+          </article>
+
+          <article class="gastro-card">
+            <img src="img/artesanias.jpg" alt="Artesanías de Calvillo" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.G6n8eTotvU5x4duU0SsTKwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <div class="gastro-text">
+              <h3>🧺 Artesanías Locales</h3>
+              <p>Los artesanos de Calvillo elaboran piezas únicas en barro, tejido de palma, bordados y trabajo en cuero. Cada pieza refleja el ingenio y la creatividad del pueblo calvillense, transmitida de generación en generación.</p>
+            </div>
+          </article>
+
+          <article class="gastro-card">
+            <img src="img/tradiciones.jpg" alt="Tradiciones de Calvillo" onerror="this.src='https://tse4.mm.bing.net/th/id/OIP.yI4TzkZAjon7H9Ycz00SiQHaEK?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+            <div class="gastro-text">
+              <h3>🎭 Tradiciones y Fiestas</h3>
+              <p>Además de la feria de la guayaba, Calvillo celebra con devoción la fiesta patronal de la Purísima Concepción en diciembre, Semana Santa con procesiones históricas y el Día de Muertos con altares muy elaborados.</p>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: GALERÍA -->
+    <section id="galeria" class="seccion seccion-galeria">
+      <div class="seccion-header">
+        <span class="seccion-num">04</span>
+        <h2>Galería</h2>
+        <div class="linea"></div>
+      </div>
+      <p class="seccion-desc">Imágenes que capturan la esencia y belleza de Calvillo, Pueblo Mágico.</p>
+      <div class="galeria-grid" id="galeriaGrid">
+
+        <div class="gal-item gal-grande">
+          <img src="img/g1.jpg" alt="Calvillo al atardecer" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.oKmFH3dJd5LUAUo1AmIfLwAAAA?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+          <div class="gal-overlay"><span>Calvillo al atardecer</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="img/g2.jpg" alt="Templo histórico" onerror="this.src='https://tse3.mm.bing.net/th/id/OIP.A0PS9a9opaqB_L6lP7jMSgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+          <div class="gal-overlay"><span>Templo histórico</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="img/g3.jpg" alt="Guayabas en cosecha" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.BK7vs7ARrjlXxZ_scIOt1gHaEn?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+          <div class="gal-overlay"><span>Cosecha de guayaba</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="img/g4.jpg" alt="Presa y naturaleza" onerror="this.src='https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400&q=80'; this.onerror=null;" />
+          <div class="gal-overlay"><span>Paisaje serrano</span></div>
+        </div>
+        <div class="gal-item gal-ancho">
+          <img src="img/g5.jpg" alt="Feria de la guayaba" onerror="this.src='https://tse1.mm.bing.net/th/id/OIP.QP_9p23k84TpCnIeD-0IggHaE2?rs=1&pid=ImgDetMain&o=7&rm=3'; this.onerror=null;" />
+          <div class="gal-overlay"><span>Feria Nacional de la Guayaba</span></div>
+        </div>
+        <div class="gal-item">
+          <img src="img/g6.jpg" alt="Centro histórico" onerror="this.src='https://www.cuponerapp.com/mexiconoce/wp-content/uploads/2017/06/Municipio-calvillo-05-1.jpg'; this.onerror=null;" />
+          <div class="gal-overlay"><span>Centro histórico</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: CONCLUSIÓN / CONTACTO -->
+    <section id="contacto" class="seccion seccion-contacto">
+      <div class="seccion-header claro">
+        <span class="seccion-num">05</span>
+        <h2>Conclusión y Contacto</h2>
+        <div class="linea"></div>
+      </div>
+      <div class="contacto-contenedor">
+
+        <article class="conclusion-box">
+          <h3>¿Por qué visitar Calvillo?</h3>
+          <p>Calvillo, Aguascalientes es mucho más que un Pueblo Mágico: es una experiencia sensorial completa. Desde el aroma de sus huertos de guayaba hasta los colores de sus fachadas coloniales, cada rincón de Calvillo invita a desconectarse del ritmo vertiginoso de la vida moderna.</p>
+          <p>Su gastronomía auténtica, sus paisajes naturales en la Sierra del Laurel y la calidez de su gente hacen de este destino un lugar que se queda grabado en la memoria de quienes lo visitan. Calvillo no solo se visita, <strong>se vive y se siente</strong>.</p>
+          <p>Si buscas un destino que combine historia, naturaleza, cultura y sabor, Calvillo es, sin duda, el lugar perfecto para tu próxima aventura en México.</p>
+          <div class="conclusion-stats">
+            <div class="stat"><span class="stat-num">2011</span><span class="stat-label">Año Pueblo Mágico</span></div>
+            <div class="stat"><span class="stat-num">#1</span><span class="stat-label">Productor de Guayaba en MX</span></div>
+            <div class="stat"><span class="stat-num">1,750m</span><span class="stat-label">Altitud sobre el mar</span></div>
+          </div>
+        </article>
+
+        <div class="contacto-info">
+          <h3>Información de Contacto</h3>
+          <div class="contacto-items">
+            <div class="contacto-item">
+              <span class="contacto-icon">📍</span>
+              <div>
+                <strong>Dirección</strong>
+                <p>H. Ayuntamiento de Calvillo<br>Plaza Principal s/n, Calvillo, Aguascalientes</p>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <span class="contacto-icon">🌐</span>
+              <div>
+                <strong>Sitio Oficial</strong>
+                <p>www.calvillo.gob.mx</p>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <span class="contacto-icon">📞</span>
+              <div>
+                <strong>Teléfono Turismo</strong>
+                <p>(449) 964-0000</p>
+              </div>
+            </div>
+            <div class="contacto-item">
+              <span class="contacto-icon">📧</span>
+              <div>
+                <strong>Correo</strong>
+                <p>turismo@calvillo.gob.mx</p>
+              </div>
+            </div>
+          </div>
+
+          <form class="contacto-form" onsubmit="enviarFormulario(event)">
+            <h4>¿Tienes alguna pregunta?</h4>
+            <input type="text" id="nombre" placeholder="Tu nombre" required />
+            <input type="email" id="email" placeholder="Tu correo electrónico" required />
+            <textarea id="mensaje" rows="4" placeholder="Escribe tu mensaje aquí..." required></textarea>
+            <button type="submit">Enviar mensaje ✉</button>
+            <p id="form-msg" class="form-ok"></p>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h2>✦ Calvillo</h2>
+        <p>Pueblo Mágico · Aguascalientes · México</p>
+      </div>
+      <div class="footer-links">
+        <a href="#inicio">Inicio</a>
+        <a href="#informacion">Información</a>
+        <a href="#lugares">Lugares</a>
+        <a href="#gastronomia">Gastronomía</a>
+        <a href="#galeria">Galería</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="footer-copy">
+        <p>Proyecto Final HTML5 — Submódulo 2</p>
+        <p>Vicente Fonseca Lucero · 2025</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
